@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<img id="slider" width="500" height="300">
+
+<script>
+
+const images = [
+    "https://picsum.photos/id/1015/500/300",
+    "https://picsum.photos/id/1025/500/300",
+    "https://picsum.photos/id/1035/500/300",
+    "https://picsum.photos/id/1045/500/300",
+    "https://picsum.photos/id/1055/500/300"
+];
+
+let index = 0;
+
+const img = document.getElementById("slider");
+
+img.src = images[index];
+
+setInterval(function() {
+
+    index++;
+
+    if(index >= images.length){
+        index = 0;
+    }
+
+    img.src = images[index];
+
+}, 3000);
+
+</script>
+
+</body>
+</html>
